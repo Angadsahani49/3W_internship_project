@@ -1,0 +1,130 @@
+{
+  "best_model": "Random Forest",
+  "dataset_rows": 1000,
+  "model_comparison": [
+    {
+      "model": "Ridge Regression",
+      "cv_r2": -0.0195,
+      "cv_rmse": 13694.3,
+      "cv_mae": 11381.59,
+      "test_r2": -0.0406,
+      "test_rmse": 14564.5,
+      "test_mae": 12031.49
+    },
+    {
+      "model": "Random Forest",
+      "cv_r2": 0.1534,
+      "cv_rmse": 12470.66,
+      "cv_mae": 10403.28,
+      "test_r2": 0.1771,
+      "test_rmse": 12951.47,
+      "test_mae": 10809.15
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_r2": 0.0711,
+      "cv_rmse": 13057.41,
+      "cv_mae": 10884.93,
+      "test_r2": 0.1188,
+      "test_rmse": 13402.28,
+      "test_mae": 11020.75
+    },
+    {
+      "model": "Hist Gradient Boosting",
+      "cv_r2": 0.0122,
+      "cv_rmse": 13474.69,
+      "cv_mae": 11112.41,
+      "test_r2": 0.1585,
+      "test_rmse": 13097.12,
+      "test_mae": 10596.93
+    }
+  ],
+  "options": {
+    "CompanyName": [
+      "Acer",
+      "Apple",
+      "Asus",
+      "Chuwi",
+      "Dell",
+      "MSI",
+      "Microsoft",
+      "hp",
+      "lenevo"
+    ],
+    "TypeOfLaptop": [
+      "2 in 1 Convertible",
+      "Business Laptop",
+      "Gaming",
+      "NoteBook",
+      "UltraBook",
+      "WorkStation"
+    ],
+    "ScreenResolution": [
+      "2K",
+      "4K",
+      "Full HD",
+      "HD 1920x1080",
+      "IPS Panel Full HD / Touchscreen 1920x1080",
+      "IPS Panel Retina Display 2560x1600"
+    ],
+    "Cpu": [
+      "AMD A9-Series 9420",
+      "AMD Ryzen 5",
+      "AMD Ryzen 7",
+      "Intel Atom x5-Z8550",
+      "Intel Celeron Dual Core 3855U",
+      "Intel Core i5",
+      "Intel Core i7",
+      "Intel Core i9",
+      "Intel Pentium Quad Core N4200",
+      "Intel Xeon E3-1505M"
+    ],
+    "Ram": [
+      "4GB",
+      "8GB",
+      "12GB",
+      "16GB"
+    ],
+    "Memory": [
+      "128GB PCIe SSD",
+      "128GB SSD",
+      "1TB Fusion Drive",
+      "1TB HDD",
+      "1TB NVMe SSD",
+      "1TB SSHD",
+      "256GB Flash Storage",
+      "256GB PCIe SSD",
+      "256GB SSD",
+      "256GB eMMC",
+      "2TB HDD",
+      "2TB NVMe SSD",
+      "2TB SATA SSD",
+      "4TB HDD",
+      "512GB NVMe SSD",
+      "512GB SSD",
+      "512GB eMMC",
+      "6TB HDD"
+    ],
+    "Gpu": [
+      "AMD Radeon RX 5600M",
+      "Intel Iris Xe Graphics",
+      "NVIDIA GeForce GTX 1650"
+    ],
+    "OpSys": [
+      "Linux",
+      "No OS",
+      "Windows 10",
+      "Windows 11",
+      "macOS"
+    ],
+    "Inches_min": 11.01,
+    "Inches_max": 18.0,
+    "Inches_default": 14.51,
+    "Weight_min": 2.0,
+    "Weight_max": 4.99,
+    "Weight_default": 3.48,
+    "Price_min": 30060.28,
+    "Price_max": 115137.37,
+    "Price_mean": 51602.26
+  }
+}
